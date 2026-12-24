@@ -1,0 +1,14 @@
+# What the tests need on Linux CI. Versions come from requirements.txt, which is
+# Windows-only (pywin32, cx_Logging) and so can't be installed whole there.
+-c requirements.txt
+customtkinter
+mediapipe
+numpy
+opencv-contrib-python
+pillow
+pygame
+vgamepad
+
+pytest==9.2.0
+ruff==0.16.9
+uv==0.14.0

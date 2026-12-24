@@ -1,0 +1,4 @@
+# Only real errors (syntax, undefined names, broken comparisons), not style.
+# Style rules would flag the project's deliberate `from imports import *`.
+[lint]
+select = ["E9", "F63", "F7", "F82"]
